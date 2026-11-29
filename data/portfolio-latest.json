@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T20:44:10.218Z",
-  "next_update": "2026-11-29T02:44:10.218Z",
+  "generated_at": "2026-11-29T00:23:53.629Z",
+  "next_update": "2026-11-29T06:23:53.629Z",
   "prices": {
     "BTC": {
       "symbol": "BTC",
       "source": "coingecko",
-      "value": 59236,
-      "change_pct": -0.7988804594481578,
-      "change_abs": -473.2248289587107,
-      "previous_close": 59709.22482895871,
-      "timestamp": "2026-11-28T20:44:09.960Z"
+      "value": 59213,
+      "change_pct": -1.1322584333128187,
+      "change_abs": -670.4441861175194,
+      "previous_close": 59883.44418611752,
+      "timestamp": "2026-11-29T00:23:53.216Z"
     }
   },
   "errors": [
@@ -19,7 +19,7 @@
     "CPFE3: HTTP 404",
     "JBSS3: HTTP 404",
     "KLBN3: HTTP 404",
-    "SANB11: HTTP 404",
-    "SAPR4: HTTP 404"
+    "SAPR4: HTTP 404",
+    "SANB11: HTTP 404"
   ]
 }
