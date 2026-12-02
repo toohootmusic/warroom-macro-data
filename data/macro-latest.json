@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T17:10:38.835Z",
-  "next_update": "2026-12-01T23:10:38.835Z",
+  "generated_at": "2026-12-02T11:25:22.621Z",
+  "next_update": "2026-12-02T17:25:22.621Z",
   "data": {
     "brent": {
       "symbol": "cb.f",
@@ -50,20 +50,20 @@
     "vix": {
       "symbol": "VIXY",
       "name": "VIX (proxy: VIXY ETF)",
-      "value": 19.1,
-      "change_pct": -5.58576,
-      "change_abs": -1.13,
+      "value": 18.71,
+      "change_pct": -7.5136,
+      "change_abs": -1.52,
       "previous_close": 20.23,
       "timestamp": "2026-12-01Z"
     },
     "btc": {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "value": 60767,
-      "change_pct": 3.105047576458365,
-      "change_abs": 1886.8442607864545,
-      "previous_close": 58880.155739213544,
-      "timestamp": "2026-12-01T17:10:38.835Z"
+      "value": 59750,
+      "change_pct": -2.435303985165307,
+      "change_abs": -1455.0941311362708,
+      "previous_close": 61205.09413113627,
+      "timestamp": "2026-12-02T11:25:22.621Z"
     }
   },
   "errors": [
