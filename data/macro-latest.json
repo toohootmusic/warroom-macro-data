@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T02:40:41.226Z",
-  "next_update": "2026-12-08T08:40:41.226Z",
+  "generated_at": "2026-12-08T06:22:04.289Z",
+  "next_update": "2026-12-08T12:22:04.289Z",
   "data": {
     "brent": {
       "symbol": "cb.f",
@@ -59,11 +59,11 @@
     "btc": {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "value": 47278,
-      "change_pct": 0.5731358138361873,
-      "change_abs": 270.96715006547265,
-      "previous_close": 47007.03284993453,
-      "timestamp": "2026-12-08T02:40:41.226Z"
+      "value": 47521,
+      "change_pct": -1.1046224501391664,
+      "change_abs": -524.9276345306332,
+      "previous_close": 48045.927634530635,
+      "timestamp": "2026-12-08T06:22:04.289Z"
     }
   },
   "errors": [
