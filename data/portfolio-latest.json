@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T15:00:15.538Z",
-  "next_update": "2026-12-10T21:00:15.538Z",
+  "generated_at": "2026-12-11T06:22:58.129Z",
+  "next_update": "2026-12-11T12:22:58.129Z",
   "prices": {
     "BTC": {
       "symbol": "BTC",
       "source": "coingecko",
-      "value": 48174,
-      "change_pct": -4.651622993474371,
-      "change_abs": -2240.872860876343,
-      "previous_close": 50414.87286087634,
-      "timestamp": "2026-12-10T15:00:15.122Z"
+      "value": 46512,
+      "change_pct": -4.58879508206251,
+      "change_abs": -2134.3403685689145,
+      "previous_close": 48646.34036856891,
+      "timestamp": "2026-12-11T06:22:57.874Z"
     }
   },
   "errors": [
