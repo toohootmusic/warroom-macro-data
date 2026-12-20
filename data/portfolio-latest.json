@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-19T21:58:13.956Z",
-  "next_update": "2026-12-20T03:58:13.956Z",
+  "generated_at": "2026-12-20T05:52:26.288Z",
+  "next_update": "2026-12-20T11:52:26.288Z",
   "prices": {
     "BTC": {
       "symbol": "BTC",
       "source": "coingecko",
-      "value": 47215,
-      "change_pct": 2.5431339884270314,
-      "change_abs": 1200.7407126358228,
-      "previous_close": 46014.25928736418,
-      "timestamp": "2026-12-19T21:58:13.713Z"
+      "value": 46385,
+      "change_pct": -1.526349333297372,
+      "change_abs": -707.997138249986,
+      "previous_close": 47092.997138249986,
+      "timestamp": "2026-12-20T05:52:16.984Z"
     }
   },
   "errors": [
     "twelvedata-batch: HTTP 429",
-    "BBAS3: HTTP 404",
-    "BRAP4: HTTP 404",
-    "CPFE3: HTTP 404",
-    "JBSS3: HTTP 404",
-    "KLBN3: HTTP 404",
-    "SANB11: HTTP 404",
-    "SAPR4: HTTP 404"
+    "SANB11: fetch failed",
+    "KLBN3: fetch failed",
+    "JBSS3: fetch failed",
+    "CPFE3: fetch failed",
+    "BRAP4: fetch failed",
+    "BBAS3: fetch failed",
+    "SAPR4: fetch failed"
   ]
 }
