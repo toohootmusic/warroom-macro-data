@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T07:30:49.103Z",
-  "next_update": "2026-12-25T13:30:49.103Z",
+  "generated_at": "2026-12-25T19:06:03.962Z",
+  "next_update": "2026-12-26T01:06:03.962Z",
   "data": {
     "brent": {
       "symbol": "cb.f",
@@ -59,18 +59,18 @@
     "btc": {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "value": 49486,
-      "change_pct": 3.5568408581813893,
-      "change_abs": 1760.1382670796424,
-      "previous_close": 47725.861732920355,
-      "timestamp": "2026-12-25T07:30:49.102Z"
+      "value": 49448,
+      "change_pct": 1.926986282405327,
+      "change_abs": 952.8561769237862,
+      "previous_close": 48495.143823076214,
+      "timestamp": "2026-12-25T19:06:03.961Z"
     }
   },
   "errors": [
     "brent: HTTP 404",
     "sp500: HTTP 404",
     "dxy: HTTP 404",
-    "usdbrl: HTTP 404",
-    "ibov: HTTP 404"
+    "ibov: HTTP 404",
+    "usdbrl: HTTP 404"
   ]
 }
