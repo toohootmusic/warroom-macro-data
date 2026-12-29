@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T23:04:33.581Z",
-  "next_update": "2026-12-29T05:04:33.581Z",
+  "generated_at": "2026-12-29T02:12:45.430Z",
+  "next_update": "2026-12-29T08:12:45.430Z",
   "data": {
     "brent": {
       "symbol": "cb.f",
@@ -50,26 +50,26 @@
     "vix": {
       "symbol": "VIXY",
       "name": "VIX (proxy: VIXY ETF)",
-      "value": 16.91,
-      "change_pct": -3.42662,
-      "change_abs": -0.60000038,
+      "value": 16.9,
+      "change_pct": -3.48373,
+      "change_abs": -0.61000061,
       "previous_close": 17.51,
       "timestamp": "2026-12-28Z"
     },
     "btc": {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "value": 48601,
-      "change_pct": -2.0353480085391116,
-      "change_abs": -989.1994856300936,
-      "previous_close": 49590.199485630095,
-      "timestamp": "2026-12-28T23:04:33.581Z"
+      "value": 48707,
+      "change_pct": 0.08038623652794313,
+      "change_abs": 39.15372422566526,
+      "previous_close": 48667.84627577433,
+      "timestamp": "2026-12-29T02:12:45.430Z"
     }
   },
   "errors": [
     "brent: HTTP 404",
-    "dxy: HTTP 404",
     "sp500: HTTP 404",
+    "dxy: HTTP 404",
     "usdbrl: HTTP 404",
     "ibov: HTTP 404"
   ]
